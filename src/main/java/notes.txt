@@ -1,0 +1,8 @@
+A Simple Netflix Eureka Client as Producer application:
+Programs:
+* SpringBootEurekaClientApplication17Application.java
+* PaymentController.java
+Notes:
+
+Output:
+http://localhost:8080/SpringBootEurekaClientApplication15/SpringBootEurekaClientApplication17/payment/paymentDetails
